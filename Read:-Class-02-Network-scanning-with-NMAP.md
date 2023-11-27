@@ -1,4 +1,4 @@
-# Network Scanning with NMAP (Internet Message Access Protocol) is primarily associated with email communication and is not directly related to network scanning. Network scanning is typically associated with tools like NMAP (Network Mapper), which is used to discover hosts and services on a computer network.
+## Network Scanning with NMAP (Internet Message Access Protocol) is primarily associated with email communication and is not directly related to network scanning. Network scanning is typically associated with tools like NMAP (Network Mapper), which is used to discover hosts and services on a computer network.
 
 ## Reading Material
 

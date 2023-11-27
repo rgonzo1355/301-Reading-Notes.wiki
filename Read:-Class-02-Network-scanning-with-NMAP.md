@@ -53,7 +53,7 @@
 - **Ping:**
   - Ping doesn't use a specific port; it's an ICMP (Internet Control Message Protocol) echo request and reply tool used to test network connectivity.
 
-## Additional Resources:
+## Resources:
 
 #### Port Scanning:
 - [Varonis - Port Scanning Techniques](https://www.varonis.com/blog/port-scanning-techniques)
